@@ -1,0 +1,13 @@
+package ec.edu.espoch.banco.interfaces;
+
+public interface DaoSavingsAccounts {
+
+    public float deposit(float value);
+
+    public float withdraw(float value);
+
+    public float calculateMontthlyInterest();
+
+    public String show();
+
+}
