@@ -1,31 +1,26 @@
-
 package ec.edu.espoch.banco.implement;
 
 import ec.edu.espoch.banco.interfaces.DaoCheckingAccounts;
 
 public class CheckingAccounts extends Accounts implements DaoCheckingAccounts {
-    
-        @Override
-        public float deposit(float value) {
+
+    @Override
+    public float deposit(float value) {
         return 0.0f;
     }
 
-        @Override
+    @Override
     public float withdraw(float value) {
         return 0.0f;
     }
 
-        @Override
-     public float montthlyStatement() {
+    @Override
+    public float calculateMontthlyInterest() {
         return 0.0f;
     }
 
-
-        @Override
+    @Override
     public String show() {
         return "";
     }
-        
-     
-    
 }
